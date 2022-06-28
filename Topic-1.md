@@ -1,5 +1,4 @@
-## Topic 1:
-Data analytics and data analysis solutions
+## Topic 1: Data analytics and data analysis solutions
 
 Definitions:
 
