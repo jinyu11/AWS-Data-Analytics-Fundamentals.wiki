@@ -34,7 +34,7 @@ Data is generated in many ways. The big question is where to put it all and how 
 
 ### Components of a data analysis solution
 
-Raw Data >> Ingest/Collect >> Store >> Process/Analyze >> Consume/Visualize >> Answers & Insights
+***Raw Data >> Ingest/Collect >> Store >> Process/Analyze >> Consume/Visualize >> Answers & Insights***
 
 **Ingest/Collect** - Collecting the raw data from transactions, logs, and IoT devices is a challenge. A good data analysis solution allows developers to ingest a wide variety of data -- structured, semistructured, and unstructured -- at any speed, from batch to streaming.
 
