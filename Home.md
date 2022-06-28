@@ -64,7 +64,7 @@ This course covers the following concepts:
 
      - Introduction to the challenges of data analytics
 
-• Lesson 2: Volume – data storage
+• [Lesson 2: Volume – data storage](https://github.com/jinyu11/AWS-Data-Analytics-Fundamentals/wiki/Lession_2_Volume-data_storage)
 
      - Introduction to Amazon S3
 
