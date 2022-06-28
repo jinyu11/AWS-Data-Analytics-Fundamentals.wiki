@@ -58,7 +58,7 @@ This course is delivered through a mix of:
 
 This course covers the following concepts:
 
-• Lesson 1: Introduction to data analysis solutions
+• [Lesson 1: Introduction to data analysis solutions](https://github.com/jinyu11/AWS-Data-Analytics-Fundamentals/wiki/Topic-1)
 
      - Data analytics and data analysis concepts
 
