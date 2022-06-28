@@ -1,3 +1,5 @@
+# Introduction to data analysis solutions
+
 In this lesson, we introduce the concept of data analytics and data analysis solutions and discuss the challenges of working with large data sets that must rapidly produce meaningful insights. We also introduce you to the five challenges (the 5 Vs) of data analysis. Lastly, we define what you need to know plan your data analysis solution.
 
 Topics in this lesson include:
@@ -21,21 +23,21 @@ There is another form of **computer-generated data** that has even less to do wi
 
 **Big data** is an industry term that has changed in recent years. Big data solutions are often part of data analysis solutions. 
 
-## Benefits of data analytics on a big scale
+### Benefits of data analytics on a big scale
 
-Customer Personalization - What products should be shown to the consumer based on their buying habits?
+**Customer Personalization** - What products should be shown to the consumer based on their buying habits?
 
-Fraud Detection - Is this pending transaction fraudulent?
+**Fraud Detection** - Is this pending transaction fraudulent?
 
-Security Threat Detection - What usage patterns indicate potential security risks from bad actors?
+**Security Threat Detection** - What usage patterns indicate potential security risks from bad actors?
 
-User Behavior - Based on social media feeds, how much influence does this person have? What kinds of products or services would they be interested in promoting?
+**User Behavior** - Based on social media feeds, how much influence does this person have? What kinds of products or services would they be interested in promoting?
 
-Financial Modeling and Forecasting - What rends can be detected in these terabytes of financial data? How can that be used to predict future market shifts?
+**Financial Modeling and Forecasting** - What rends can be detected in these terabytes of financial data? How can that be used to predict future market shifts?
 
-Real-Time Alerting - What is the problem and who needs to be notified?
+**Real-Time Alerting** - What is the problem and who needs to be notified?
 
-## Characteristics of big data
+### Characteristics of big data
 
 Data is generated in many ways. The big question is where to put it all and how to use it to create value or generate competitive advantages. The challenges identified in many data analysis solutions can be summarized by five key challenges: volume, velocity, variety, veracity, and value.
 
@@ -51,56 +53,49 @@ Data is generated in many ways. The big question is where to put it all and how 
 
 **Consume/Visualize** - You have two ways to consume data: by querying or by using business intelligence (BI) tools. Querying produces results that are great for quick analysis by data analysts. BI tools produce visualizations that are grouped into reports and dashboards to help users explore data and determine the best actions to take. 
 
-# Volume - data storage
+## Topic 2: Introduction to the challenges of data analytics
 
-There are three broad classifications of data source types:
+**Volume**
+- Volume means the amount of data that will be ingested by the solution - the total size of the data coming in.
 
-   - **Structured data** is organized and stored in the form of values that are grouped into rows and columns of a table.
-   - **Semistructured data** is often stored in a series of key-value pairs that are grouped into elements within a file.
-   - **Unstructured data** is not structured in a consistent way. Some data may have structure similar to semi-structured data but others may only contain metadata.
+- Solutions must work efficiently across distributed systems and be easily expandable in order to accommodate spikes in traffic.
 
-Modern data management platforms must capture data from diverse sources at speed and scale. Data needs to be pulled together in manageable, central repositories—breaking down traditional silos. The benefits of collection and analysis of all business data must outweigh the costs.
+**Velocity**
+- Velocity means the speed of data entering a solution. Many organizations now require near real-time ingestion and processing of data.
 
-# Introduction to Amazon S3
+- The high velocity of data results in a shorter time to analyze than traditional data processing can provide.
 
-Amazon S3 = Amazon Simple Storage Service = storage platform; This service is an object store, which means you can store just about any kind of discrete object in it. An object is how Amazon S3 refers to files.
+- Solutions must be able to manage this velocity efficiently. Processing systems must be able to return results within an acceptable time frame.
 
-The benefits of Amazon S3 include the following:
-    - Store anything
-    - Secure object storage
-    - Natively online, HTTP access
-    - Unlimited scalability 
-    - 99.999999999% durability
+**Variety**
+- Data can come from many different sources. Variety means the number of different sources - and the types of sources - that the solution will use.
 
-## Amazon S3 concepts:
+- Solutions need to be sophisticated enough to manage all the different types of data while providing accurate analysis of the data.
 
-Amazon S3 stores data as *objects* within *buckets*.
+**Veracity**
+- Veracity is the degree to which data is accurate, precise, and trusted. It is contingent on the integrity and trustworthiness of the data.
 
-An **object** is composed of a file and any metadata that describes that file. To store an object in Amazon S3, you upload the file you want to store into a bucket. When you upload a file, you can set permissions on the object and add any metadata.
+- Solutions should be able to identify the common flaws in the data and fix them before the data is stored. This is known as data cleansing. This process must be able to be completed within the time requirements of the solution, up to and including real-time processing speeds.
 
-**Buckets** are logical containers for objects. You can have one or more buckets in your account and can control access for each bucket individually. You control who can create, delete, and list objects in the bucket. You can also view access logs for the bucket and its objects and choose the geographical region where Amazon S3 will store the bucket and its contents.
 
-## Accessing your content
+**Value**
+- Value is the ability for a solution to extract meaningful information from the data that has been stored and analyzed. Solutions must be able to produce the right form of analytical results to inform business decision makers and stakeholders of insights using trusted reports and dashboards.
 
-Once objects have been stored in an Amazon S3 bucket, they are given an *object key*. Use this, along with the bucket name, to access the object.
+### Planning a data analysis solution
 
-An **object key** is the unique identifier for an object in a bucket. Because the combination of a bucket, key, and version ID uniquely identifies each object, you can think of Amazon S3 as a basic data map between "bucket + key + version" and the object itself. Every object in Amazon S3 can be uniquely addressed through the combination of the web service endpoint, bucket name, key, and (optionally) version.
+**Know where your data comes from**
+- The majority of data ingested by data analysis solutions comes from existing on-premises databases and file stores. This data is often in a state where the required processing within the solution will be minimal.
 
-## Data analysis solutions on Amazon S3 
+- Streaming data is a source of business data that is gaining popularity. This data source is less structured. It may require special software to collect the data and specific processing applications to correctly aggregate and analyze it in near real-time.
 
-- Decoupling of storage from compute and data processing  
-  - With Amazon S3, you can cost-effectively store all data types in their native formats. You can then launch as many or as few virtual servers needed using Amazon Elastic Compute Cloud (Amazon EC2) and use AWS analytics tools to process your data. You can optimize your EC2 instances to provide the correct ratios of CPU, memory, and bandwidth for best performance.
-  - Decoupling your processing and storage provides a significant number of benefits, including the ability to process and analyze the same data with a variety of tools. ```
+- Public data sets are another source of data for businesses.  These include census data, health data, population data, and many other datasets that help businesses understand the data they are collecting on their customers.  This data may need to be transformed so that it will contain only what the business needs.
 
-- Centralized data architecture 
-  - Amazon S3 makes it easy to build a multi-tenant environment, where many users can bring their own data analytics tools to a common set of data. This improves both cost and data governance over traditional solutions, which require multiple copies of data to be distributed across multiple processing platforms.
+**Know the options for processing your data**
+- There are many different solutions available for processing your data. There is no one-size-fits-all approach. You must carefully evaluate your business needs and match them to the services that will combine to provide you with the required results. 
 
-  - Although this may require an additional step to load your data into the right tool, using Amazon S3 as your central data store provides even more benefits over traditional storage options.
+- Throughout this course, we will cover the services that AWS offers for each of the components pictured below.
 
-- Integration with clusterless and serverless AWS services 
-  - Combine Amazon S3 with other AWS services to query and process data. Amazon S3 also integrates with AWS Lambda serverless computing to run code without provisioning or managing servers. Amazon Athena can query Amazon S3 directly using the Structured Query Language (SQL), without the need for data to be ingested into a relational database.
+**Know what you need to learn from your data**
+- You must be prepared to learn from your data, work with internal teams to optimize efforts, and be willing to experiment. 
 
-  - With all of these capabilities, you only pay for the actual amounts of data you process or the compute time you consume.
-
-- Standardized Application Programing Interfaces (APIs) 
-  - Representational State Transfer (REST) APIs are programming interfaces commonly used to interact with files in Amazon S3. Amazon S3's RESTful APIs are simple, easy to use, and supported by most major third-party independent software vendors (ISVs), including Apache Hadoop and other leading analytics tool vendors. This allows customers to bring the tools they are most comfortable with and knowledgeable about to help them perform analytics on data in Amazon S3.
+- It is vital to spot trends, make correlations, and run more efficient and profitable businesses. It's time to put your data to work.
