@@ -54,31 +54,31 @@ An **object key** is the unique identifier for an object in a bucket. Because th
 
 ## Topic 2: Introduction to data lakes
 
-Business challenge
+A **data lake** is an architectural concept that helps you manage multiple data types from multiple sources, both structured and unstructured, through a single set of tools. ...Having a single source of truth. When we talk about truth in relation to data, we mean the trustworthiness of the data.
 
 A **data lake** is a *centralized repository* that allows you to store *structured*, *semistructured*, and *unstructured* data at any scale.
 
-On-Premises Data Movement
+***On-Premises Data Movement***
 
 > Data lakes allow you to import any amount of data. Data is collected from multiple sources and moved into the data lake in its original format.
 
 > This process allows you to scale to data of any size, while saving time from defining data structures, schemas, and transformations.
 
-Real-time Data Movement
+***Real-time Data Movement***
 
 > Data lakes allow you to import any amount of data that can come in real time. Data can be collected form multiple stream data sources and moved into the data lake in its original format
 
-Machine Learning
+***Machine Learning***
 
 > Data lakes enable organizations to generate different types of insights including reporting on historical data and implementing machine learning where models are built to forecast lifely outcomes and suggest a range of prescribed actions to achieve the optimal result.
 
-Analytics
+***Analytics***
 
 > This includes open source frameworks such as Apache Hadoop, Presto, and Apache Spark and commercial offerings from data warehouse and business intelligence vendors.
 
 > Data lakes allow you to run analytics without the need to move your data to a separate analytics system.
 
-Storage and protection
+***Storage and protection***
 
 > Data lakes allow you to store relational data from places such as operational databases and line-of-business applications and non-relational data from places such as mobile apps, Internet of Things(IoT) devices, and social media.
 
@@ -86,7 +86,9 @@ Storage and protection
 
 > Finally, data must be secured to ensure your data assets are protected.
 
-## Benefits of data lakes:
+**Data lakes** promise the ability to store all data for a business in a single repository. You can leverage data lakes to store large volumes of data instead of persisting that data in data warehouses.
+
+### Benefits of data lakes:
 
 **Single source of truth** - Be careful not to let your data lake become a swamp. Enforce proper organization
 
@@ -102,6 +104,28 @@ Storage and protection
    - Help you to categorize and manage your data simply and efficiently. Use AWS Glue to understand the data within your data lake, prepare it, and load it reliably into data stores. Once AWS Glue catalogs your data, it is immediately searchable, can be queried, and is available for ETL processing.
    - Help you turn data into meaningful insights. Harness the power of purpose-built analytic services for a wide range of use cases, such as interactive analysis, data processing using Apache Spark and Apache Hadoop, data warehousing, real-time analytics, operational analytics, dashboards, and visualizations.
 
+A data lake on AWS can help you do the following:
 
+- Collect and store any type of data, at any scale, and at low cost
+- Secure the data and prevent unauthorized access
+- Catalog, search, and find the relevant data in the central repository
+- Quickly and easily perform new types of data analysis
+- Use a broad set of analytic engines for one-time analytics, real-time streaming, predictive analytics, AI, and machine learning
+
+**AWS Lake Formation** makes it easy to ingest, clean, catalog, transform, and secure your data and make it available for analysis and machine learning.
 
 ## Topic 3: Introduction to data storage methods
+
+Traditional storage methods such as data warehouses are still very popular and relevant. However, data lakes have become more popular recently.
+
+AWS data warehousing = Amazon Redshift
+AWS data lake = Amazon S3
+**Amazon Redshift Spectrum** allows you to combine your data lake and data warehouse as if it were a single source of data. **Amazon Redshift Spectrum** allows you to query across both spaces.
+> When storing massive volumes of data, both structured and unstructured, we recommend building a data lake on AWS. 
+> When storing massive amounts of structured data for complex analysis, we recommend storing your data in a data warehouse using Amazon Redshift.
+
+A **data warehouse** is a central repository of structured data from many data sources. This data is transformed, aggregated, and prepared for business reporting and analysis.
+
+Data lakes do not replace data warehouses. Data flows into a data warehouse from transactional systems, relational databases, and other sources. The data can be structures, semistructures, and unstructured data, but they need to be transformed into structured data before they are stores in the data warehouse. Data is stored within the data warehouse using a **schema**. A **schema** defines how data is stored within tables, columns, and rows.
+
+A subset of data from a data warehouse is called a **data mart**. **Data marts** only focus on one subject or functional area. 
