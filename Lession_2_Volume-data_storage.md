@@ -54,4 +54,54 @@ An **object key** is the unique identifier for an object in a bucket. Because th
 
 ## Topic 2: Introduction to data lakes
 
+Business challenge
+
+A **data lake** is a *centralized repository* that allows you to store *structured*, *semistructured*, and *unstructured* data at any scale.
+
+On-Premises Data Movement
+
+> Data lakes allow you to import any amount of data. Data is collected from multiple sources and moved into the data lake in its original format.
+
+> This process allows you to scale to data of any size, while saving time from defining data structures, schemas, and transformations.
+
+Real-time Data Movement
+
+> Data lakes allow you to import any amount of data that can come in real time. Data can be collected form multiple stream data sources and moved into the data lake in its original format
+
+Machine Learning
+
+> Data lakes enable organizations to generate different types of insights including reporting on historical data and implementing machine learning where models are built to forecast lifely outcomes and suggest a range of prescribed actions to achieve the optimal result.
+
+Analytics
+
+> This includes open source frameworks such as Apache Hadoop, Presto, and Apache Spark and commercial offerings from data warehouse and business intelligence vendors.
+
+> Data lakes allow you to run analytics without the need to move your data to a separate analytics system.
+
+Storage and protection
+
+> Data lakes allow you to store relational data from places such as operational databases and line-of-business applications and non-relational data from places such as mobile apps, Internet of Things(IoT) devices, and social media.
+
+> Data lakes also give you the ability to understand what data is in the lake through crawling, cataloging, and indexing of data.
+
+> Finally, data must be secured to ensure your data assets are protected.
+
+## Benefits of data lakes:
+
+**Single source of truth** - Be careful not to let your data lake become a swamp. Enforce proper organization
+
+**Store any type of data, regardless of structure** - Be careful to ensure that data within the data lake is relevant and does not go unused. Trains users on how to access the data, and set retention policies to ensure that data stays refreshed.
+
+**Can be analyzed using artificial intelligence (AI) and machine learning** - Be careful to learn how to use data in new ways. Don't limit analytics to typical data warehouse-style analytics, AI and machine learning offer significant insights.
+
+## Benefits of a data lake on AWS
+
+   - Are a cost-effective data storage solution. You can durably store a nearly unlimited amount of data using Amazon S3.
+   - Implement industry-leading security and compliance. AWS uses stringent data security, compliance, privacy, and protection mechanisms.
+   - Allow you to take advantage of many different data collection and ingestion tools to ingest data into your data lake. These services include Amazon Kinesis for streaming data and AWS Snowball appliances for large volumes of on-premises data.
+   - Help you to categorize and manage your data simply and efficiently. Use AWS Glue to understand the data within your data lake, prepare it, and load it reliably into data stores. Once AWS Glue catalogs your data, it is immediately searchable, can be queried, and is available for ETL processing.
+   - Help you turn data into meaningful insights. Harness the power of purpose-built analytic services for a wide range of use cases, such as interactive analysis, data processing using Apache Spark and Apache Hadoop, data warehousing, real-time analytics, operational analytics, dashboards, and visualizations.
+
+
+
 ## Topic 3: Introduction to data storage methods
