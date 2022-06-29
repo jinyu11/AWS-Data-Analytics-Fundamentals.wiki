@@ -129,3 +129,16 @@ A **data warehouse** is a central repository of structured data from many data s
 Data lakes do not replace data warehouses. Data flows into a data warehouse from transactional systems, relational databases, and other sources. The data can be structures, semistructures, and unstructured data, but they need to be transformed into structured data before they are stores in the data warehouse. Data is stored within the data warehouse using a **schema**. A **schema** defines how data is stored within tables, columns, and rows.
 
 A subset of data from a data warehouse is called a **data mart**. **Data marts** only focus on one subject or functional area. 
+
+
+### Apache Hadoop
+Hadoop uses a **distributed processing architecture**, in which a task is mapped to a cluster of commodity servers for processing. Each piece of work distributed to the cluster servers can be run or re-run on any of the servers. The cluster servers frequently use the **Hadoop Distributed File System (HDFS)** to store data locally for processing. 
+
+### Benefits of using Apache Hadoop
+- Handle uncertainty better
+- Manage Data Variety
+- Wide selection of solutions
+- Build for volume and velocity
+
+**Amazon EMR(Elastic MapReduce)** is the AWS service that implements Hadoop frameworks.
+
